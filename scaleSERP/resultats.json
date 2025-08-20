@@ -1,0 +1,294 @@
+{
+  "request_info": {
+    "success": true,
+    "credits_used": 5,
+    "credits_remaining": 95,
+    "credits_used_this_request": 1
+  },
+  "search_parameters": {
+    "q": "domino's pizza",
+    "location": "Paris,Paris,Ile-de-France,France",
+    "device": "mobile",
+    "page": "1",
+    "num": "20",
+    "engine": "google"
+  },
+  "search_metadata": {
+    "created_at": "2025-08-20T13:59:34.251Z",
+    "processed_at": "2025-08-20T13:59:38.614Z",
+    "total_time_taken": 4.36,
+    "engine_url": "https://www.google.fr/search?q=domino%27s+pizza&uule=w+CAIQICIgUGFyaXMsUGFyaXMsSWxlLWRlLUZyYW5jZSxGcmFuY2U&gl=fr&hl=fr&num=20",
+    "html_url": "https://api.scaleserp.com/search?api_key=2AA472ECC358425897443CAC06F25FC2&q=domino%27s+pizza&location=Paris%2CParis%2CIle-de-France%2CFrance&device=mobile&page=1&num=20&engine=google&output=html",
+    "json_url": "https://api.scaleserp.com/search?api_key=2AA472ECC358425897443CAC06F25FC2&q=domino%27s+pizza&location=Paris%2CParis%2CIle-de-France%2CFrance&device=mobile&page=1&num=20&engine=google&output=json",
+    "location_auto_message": "We have automatically set the 'google_domain', 'gl' and 'hl' parameters to match the supplied location of 'Paris,Paris,Ile-de-France,France'. You can stop this behaviour by setting the 'location_auto' parameter to 'false'."
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "block_position": 2,
+      "title": "Domino's Pizza",
+      "link": "https://www.dominos.fr/",
+      "domain": "www.dominos.fr",
+      "displayed_link": "https://www.dominos.fr",
+      "snippet": "Domino's Pizza, le spécialiste de la pizza à emporter ou en livraison à domicile. Toutes les valeurs nutritionnelles sont issues de calculs théoriques (sur une ..."
+    },
+    {
+      "position": 2,
+      "block_position": 4,
+      "title": "Domino's Pizza | Paris",
+      "link": "https://www.facebook.com/DominosParis2/?locale=fr_FR",
+      "domain": "www.facebook.com",
+      "displayed_link": "Plus de 850 abonnés",
+      "snippet": "Paris 2, vous allez adorer la pizza du moment ! Boulettes de bœuf, merguez, jalapeños, oignons, mozzarella et sauce tomate : un mariage explosif de ..."
+    },
+    {
+      "position": 3,
+      "block_position": 5,
+      "title": "Domino's pizza à Paris (75)",
+      "link": "https://www.pagesjaunes.fr/annuaire/paris-75/dominos-pizza",
+      "domain": "www.pagesjaunes.fr",
+      "thumbnails": [
+        {
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-1QPr1r_rS17PIvWX7rTrv19yXoJwXIVSYAB4YnLNTcw0UfpB"
+        },
+        {
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0QX2lKgJrucHwS8aD-_WYeldia0POPCmisODr9YK3VPHg0H8w"
+        },
+        {
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-1QPr1r_rS17PIvWX7rTrv19yXoJwXIVSYAB4YnLNTcw0UfpB"
+        }
+      ],
+      "displayed_link": "https://www.pagesjaunes.fr"
+    },
+    {
+      "position": 4,
+      "block_position": 6,
+      "title": "Domino's Pizza",
+      "link": "https://fr.wikipedia.org/wiki/Domino%27s_Pizza",
+      "domain": "fr.wikipedia.org",
+      "displayed_link": "https://fr.wikipedia.org",
+      "snippet": "Domino's Pizza est une multinationale américaine de la restauration rapide spécialisée dans la préparation et la livraison de pizza. Domino's Pizza. logo de ..."
+    },
+    {
+      "position": 5,
+      "block_position": 7,
+      "title": "DOMINO'S PIZZA PUTEAUX - 82 Rue Jean Jaurès - Restaurant Avis, ...",
+      "link": "https://www.tripadvisor.fr/Restaurant_Review-g196586-d5895318-Reviews-Domino_s_Pizza-Puteaux_La_Defense_Hauts_de_Seine_Ile_de_France.html",
+      "domain": "www.tripadvisor.fr",
+      "displayed_link": "https://www.tripadvisor.fr",
+      "snippet": "Dominos reste une valeur sûre pour ce qui est à emporter. La livraison, assurément c'est le loto... Large choix de pizzas et tarifs abordables (1 achetée = 1 ..."
+    },
+    {
+      "position": 6,
+      "block_position": 8,
+      "title": "Domino's Pizza Paris - Restaurant (adresse, horaires, avis, menu, ...",
+      "link": "https://www.pagesjaunes.fr/pros/06549918",
+      "domain": "www.pagesjaunes.fr",
+      "displayed_link": "https://www.pagesjaunes.fr",
+      "snippet": "Domino's Pizza est ouvert : Le Lundi de 11:30 à 14:30 et de 18:00 à 23:00; Le Mardi de 11:30 à 14:30 et de 18:00 à 23:00; Le Mercredi de 11:30 à 14:30 et de 18: ..."
+    },
+    {
+      "position": 7,
+      "block_position": 9,
+      "title": "DOMINO'S PIZZA PARIS 2 - 14 Rue Saint-marc, Vivienne - Tripadvisor",
+      "link": "https://fr.tripadvisor.be/Restaurant_Review-g187147-d15290586-Reviews-Domino_s_Pizza-Paris_Ile_de_France.html",
+      "domain": "fr.tripadvisor.be",
+      "displayed_link": "https://fr.tripadvisor.be",
+      "snippet": "Fondée en 1960 dans le Michigan, Domino's Pizza est aujourd'hui le leader de la pizza livrée et à emporter. Des recettes incontournables ..."
+    },
+    {
+      "position": 8,
+      "block_position": 10,
+      "title": "DOMINO'S PIZZA À PARIS, Pizzeria (Numéro, adresse, horaires, avis)",
+      "link": "https://restaurants-de-france.fr/fr/domino-s-pizza-paris-1288677.html",
+      "domain": "restaurants-de-france.fr",
+      "displayed_link": "https://restaurants-de-france.fr",
+      "snippet": "Domino's Pizza, situé au 4 Bis Rue de Châteaudun, 75009 Paris, est une référence incontournable pour les amateurs de pizza en livraison."
+    },
+    {
+      "position": 9,
+      "block_position": 11,
+      "title": "Domino's Pizza, 97 Rue Didot, Paris, 75014, FR",
+      "link": "https://www.mapquest.com/fr/dominos-pizza-543174555",
+      "domain": "www.mapquest.com",
+      "displayed_link": "https://www.mapquest.com",
+      "snippet": "Fondée en 1960 dans le Michigan, Domino's Pizza est aujourd'hui le leader de la pizza livrée et à emporter. Des recettes incontournables telles que la Cannibale ..."
+    },
+    {
+      "position": 10,
+      "block_position": 12,
+      "title": "Domino's Pizza - Commandez vos pizzas a Dominos' pizza",
+      "link": "https://www.dominos.be/fr/",
+      "domain": "www.dominos.be",
+      "displayed_link": "https://www.dominos.be",
+      "snippet": "Commandez vos pizzas en ligne chez Domino's Pizza via dominos.be - Livraison ou à emporter."
+    },
+    {
+      "position": 11,
+      "block_position": 13,
+      "title": "Domino's Pizza à Neuilly Plaisance",
+      "link": "https://www.118712.fr/professionnels/WkNVXlZcGgQ",
+      "domain": "www.118712.fr",
+      "displayed_link": "https://www.118712.fr",
+      "snippet": "SIREN: 841622038. Forme juridique: 5710. Création d'entreprise: 10 août 2018. Effectif de l'entreprise: 20 à 49 salariés. Autres dénominations: Domino's ..."
+    },
+    {
+      "position": 12,
+      "block_position": 15,
+      "title": "Domino's Pizza, 1 Rue Bosio, Paris, 75016, FR",
+      "link": "https://www.mapquest.com/fr/dominos-pizza-543174381",
+      "domain": "www.mapquest.com",
+      "displayed_link": "https://www.mapquest.com",
+      "snippet": "Takeaway chain providing a large choice of pizzas, chicken and many sides. Order online. Also at this address. Photo by Management. Domino's Pizza."
+    },
+    {
+      "position": 13,
+      "block_position": 16,
+      "title": "Escroquerie à Domino's Pizza : les enseignes d'Hénin-Beaumont et ...",
+      "link": "https://www.lavoixdunord.fr/1612675/article/2025-08-05/escroquerie-domino-s-pizza-les-enseignes-d-henin-beaumont-et-douai-rouvertes",
+      "domain": "www.lavoixdunord.fr",
+      "displayed_link": "https://www.lavoixdunord.fr",
+      "snippet": "Les 24 salariés des antennes d'Hénin-Beaumont et Douai ont été conservés après l'affaire d'escroquerie à un million d'euros détournés par ..."
+    },
+    {
+      "position": 14,
+      "block_position": 17,
+      "title": "Promotions, offres et remises chez Dominos",
+      "link": "https://www.dominos.be/fr/offres-du-moment/",
+      "domain": "www.dominos.be",
+      "displayed_link": "https://www.dominos.be",
+      "snippet": "Domino's Pizza a encore meilleur goût si vous devez payer moins cher. Nous changeons régulièrement notre menu et nos offres. Consultez les offres en vigueur ..."
+    },
+    {
+      "position": 15,
+      "block_position": 18,
+      "title": "Domino's Pizza à proximité - Localisation, Horaires",
+      "link": "https://fr.mappy.com/app/dominos-pizza",
+      "domain": "fr.mappy.com",
+      "displayed_link": "https://fr.mappy.com",
+      "snippet": "Domino's Pizza · Domino's Pizza Saint-Gervais-la-Forêt. 71 Route Nationale, 41350 Saint-Gervais-la-Forêt · Domino's Pizza. 14 r Victor Hugo, 35600 Redon."
+    }
+  ],
+  "local_results": [
+    {
+      "position": 1,
+      "title": "Domino's Pizza Paris 20 - Belleville",
+      "address": "391 Rue des Pyrénées",
+      "sponsored": false,
+      "block_position": 3
+    },
+    {
+      "position": 2,
+      "title": "Domino's Pizza Paris 2",
+      "address": "14 Rue Saint-Marc",
+      "sponsored": false,
+      "block_position": 3
+    },
+    {
+      "position": 3,
+      "title": "Domino's Pizza Saint-Ouen",
+      "address": "Saint-Ouen-sur-Seine",
+      "sponsored": false,
+      "block_position": 3
+    }
+  ],
+  "search_refinement": {
+    "items": [
+      {
+        "title": "CARTE",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+CARTE&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzjdIOKHWVoAuYlxRRlTKxoPb67VAtiYg3qoJ9OOhVe3aJBpRrip6SeRixcGv1d5skIfBN7fqzmb8ZysiJkpQk7gSFaYmIZJNRGSPFr2xTDarriLVm_0rWzcvWNdOPshKbv8NoV6aj0ocsZTZI0et81AXnncNTEFKe8KOJWVqgd6Y5CWbiqKLcT4A-CMytNBIG_HPaf8qly-K8CnYPmnwBfQQZaGI&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAB6BAgaEAE&ictx=0",
+        "block_position": 1
+      },
+      {
+        "title": "Menu",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+menu&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzwg9fzGA8H9-mz0K51Ynga3k3GChgiOUVXgQ1j2zzvsZ7iDSaFzQVQldQvVEgEWnOxAHrVugYNOlgYjG6fFT4Erm1oYC6v-XDmNkGsQaEJ6ec8YdhojW6rQmCfI6bGNW4A_KpO0gjMleGyimwxqBdpE25HrIOcloBozJWHtTvWU6TB3ZZNZ9PFLyVTv03L5KcK0tgkW1d72YmTMvBJ6q2A_V3vqc&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAF6BAgdEAE&ictx=0",
+        "block_position": 1
+      },
+      {
+        "title": "Ouvert actuellement",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=domino%27s+pizza+ouvert+actuellement&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz2x8crfwck5J_R17kbQbdJZsKcfg6XcG0ALN452E-dSd9KuNbOLw9mHcKKYM-WGk9-J6oosYdFD7CEdy-sVOrSjHEInYGNpJr2GlQpTleskTLfGv-MWJWIvF5krj-be25zyYMPXZQxWhEvuVYhixb0QGoyQzEy4Q-a4xmsPBpYMFkKRYuScp_5HAn3iUGe6f9sTDOYA&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAJ6BAgbEAE&ictx=0",
+        "block_position": 1
+      },
+      {
+        "title": "Numero",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+num%C3%A9ro&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzR35K3OV_dV_e_eNJncrtaD1tvJ_UWwnS1yvAgkd3G_3_amLMwszlfVDYzgS2c0qQnE4btn5oA6QYVumWiKIRlAin9QiE9fYFP9eGUS-W4v9W2HOISBNADVwt5zZdBRpEAz_BcWp_4mf7ram31llai3Krvn2VC3P-jQGADB4dMZ2EZ-BPaUwotA8F3tjvPodo6s8Z-WetnDjHjhB3BDnbxYl3PfbkNIH-2Xvt2yz4p3Rc6H0c&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAN6BAgfEAE&ictx=0",
+        "block_position": 1
+      },
+      {
+        "title": "Halal",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+Halal&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzjdIOKHWVoAuYlxRRlTKxoPb67VAtiYg3qoJ9OOhVe3YFR3unhNmgCn8gLTHNmZ7FfZt_IEj2gH3wRqNt7wa3abv3x17zvteHSG3-Eq7B_8h8XN6SJtOtE2fG9zT59QglH6oYfvVhnapxTl60DxkzHkwoI-FGFwi4GdE91A5iUqsYFptUCJ1b5knyBqqYaDrW1pBzVQCPyi8907ppUav75JGqFes&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAR6BAggEAE&ictx=0",
+        "block_position": 1
+      },
+      {
+        "title": "Tarif",
+        "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+tarif&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzjdIOKHWVoAuYlxRRlTKxoPb67VAtiYg3qoJ9OOhVe3alYFl9i1Sjn8gKlAJJHoXtqXSsiZhkWJXykIhJwuhXCHXLdWwipMTrhSInZJ2oD8-hJg6Ia0N7MOAq4Cp_BA3JhJJ2E0B_UDSkiKFUKLYVunUQ-aneT0GkNzBjv8ixlTnIXzyL7sDV7Zae1moJWdpq5PAluWMdjZJJtt9tk20vW_OCpOU&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQxKsJKAV6BAgeEAE&ictx=0",
+        "block_position": 1
+      }
+    ]
+  },
+  "related_searches": [
+    {
+      "query": "Domino's Pizza CARTE",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+CARTE&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgoEAE",
+      "block_position": 14
+    },
+    {
+      "query": "Domino's Pizza menu",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+menu&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAhBEAE",
+      "block_position": 14
+    },
+    {
+      "query": "Domino's Pizza ouvert actuellement",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+ouvert+actuellement&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAg4EAE",
+      "block_position": 14
+    },
+    {
+      "query": "Pizza Hut",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Pizza+Hut&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAg2EAE",
+      "block_position": 14
+    },
+    {
+      "query": "Domino's Pizza Halal",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+Halal&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgvEAE",
+      "block_position": 14
+    },
+    {
+      "query": "Domino's Pizza numéro",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+num%C3%A9ro&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgqEAE",
+      "block_position": 14
+    },
+    {
+      "query": "Domino's Pizza tarif",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+tarif&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgpEAE",
+      "block_position": 19
+    },
+    {
+      "query": "Domino's Pizza promo",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+promo&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAg9EAE",
+      "block_position": 19
+    },
+    {
+      "query": "Domino's Pizza menu prix",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+menu+prix&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAg7EAE",
+      "block_position": 19
+    },
+    {
+      "query": "Code promo Domino's Pizza",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Code+promo+Domino%27s+Pizza&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAg3EAE",
+      "block_position": 19
+    },
+    {
+      "query": "Coupon Domino's Pizza",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Coupon+Domino%27s+Pizza&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgwEAE",
+      "block_position": 19
+    },
+    {
+      "query": "Domino's Pizza carte prix livraison",
+      "link": "https://www.google.fr/search?num=20&sca_esv=1c2c48b035966a68&gl=fr&hl=fr&q=Domino%27s+Pizza+carte+prix+livraison&sa=X&ved=2ahUKEwiF1uKQxpmPAxVtJEQIHS64J8EQ1QJ6BAgrEAE",
+      "block_position": 19
+    }
+  ],
+  "search_information": {
+    "original_query_yields_zero_results": false
+  }
+}

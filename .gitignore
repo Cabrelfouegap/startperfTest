@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements
+.env
+
+# VSCode
+.vscode/
+
+# Autres fichiers temporaires
+*.log
+*.tmp
